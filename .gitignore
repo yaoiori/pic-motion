@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+installer-output/
+
+# Large third-party binaries are distributed through GitHub Releases.
+/bin/*
+!/bin/README.md
+*.exe
+*.zip
+*.7z
+*.lnk
+SHA256SUMS.txt
+wallpaper_studio.zip
+/e2e-v033-output/
+
+# Code signing private material
+certs/
+*.pfx
+*.p12
+signing.local.json
+
+# Local test and render artifacts
+smoke-output/
+smoke-all/
+engine-check/
+*.log
+
+# Preview source originals are large; release assets are generated proxies/posters
+assets/preview-source/
+
+# OS/editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

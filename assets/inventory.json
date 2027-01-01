@@ -1,0 +1,1533 @@
+{
+  "preview_count": 26,
+  "script_count": 22,
+  "previews": [
+    {
+      "category": "人物微动与视差漂移",
+      "effect_folder": "三层视差景深漂移版",
+      "file": "微信图片_20241011190735_clear__C.mp4",
+      "relative_path": "人物微动与视差漂移\\三层视差景深漂移版\\微信图片_20241011190735_clear__C.mp4",
+      "size_bytes": 6118225,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "6105731",
+        "duration": "8.000000",
+        "format_bit_rate": "6118225",
+        "size": "6118225"
+      }
+    },
+    {
+      "category": "人物微动与视差漂移",
+      "effect_folder": "透明融合视差柔光-六秒版",
+      "file": "character__012-smooth-light-soft__6s-720p-930k-hevc.mp4",
+      "relative_path": "人物微动与视差漂移\\透明融合视差柔光-六秒版\\character__012-smooth-light-soft__6s-720p-930k-hevc.mp4",
+      "size_bytes": 709509,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "180",
+        "video_bit_rate": "941872",
+        "duration": "6.000000",
+        "format_bit_rate": "946012",
+        "size": "709509"
+      }
+    },
+    {
+      "category": "块状吸附还原",
+      "effect_folder": "块状吸附强化A",
+      "file": "character__A-original-strengthened__10s-1000k.mp4",
+      "relative_path": "块状吸附还原\\块状吸附强化A\\character__A-original-strengthened__10s-1000k.mp4",
+      "size_bytes": 1105995,
+      "probe": {
+        "codec": "h264",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "872934",
+        "duration": "10.000000",
+        "format_bit_rate": "884796",
+        "size": "1105995"
+      }
+    },
+    {
+      "category": "块状吸附还原",
+      "effect_folder": "块状逐级吸附还原版",
+      "file": "character__A-full-restore__10s-1000k.mp4",
+      "relative_path": "块状吸附还原\\块状逐级吸附还原版\\character__A-full-restore__10s-1000k.mp4",
+      "size_bytes": 1167048,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "921572",
+        "duration": "10.000000",
+        "format_bit_rate": "933638",
+        "size": "1167048"
+      }
+    },
+    {
+      "category": "块状吸附还原",
+      "effect_folder": "弧线落地还原版",
+      "file": "character__C-natural-arc-landing__8s-1000k.mp4",
+      "relative_path": "块状吸附还原\\弧线落地还原版\\character__C-natural-arc-landing__8s-1000k.mp4",
+      "size_bytes": 695121,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "682788",
+        "duration": "8.000000",
+        "format_bit_rate": "695121",
+        "size": "695121"
+      }
+    },
+    {
+      "category": "块状吸附还原",
+      "effect_folder": "自然还原块状汇聚版",
+      "file": "character__A-natural-restore__8s-1000k.mp4",
+      "relative_path": "块状吸附还原\\自然还原块状汇聚版\\character__A-natural-restore__8s-1000k.mp4",
+      "size_bytes": 727530,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "715181",
+        "duration": "8.000000",
+        "format_bit_rate": "727530",
+        "size": "727530"
+      }
+    },
+    {
+      "category": "块状吸附还原",
+      "effect_folder": "轨道光粒环绕汇聚版",
+      "file": "character__B-glow-orbit__10s-1000k.mp4",
+      "relative_path": "块状吸附还原\\轨道光粒环绕汇聚版\\character__B-glow-orbit__10s-1000k.mp4",
+      "size_bytes": 1149624,
+      "probe": {
+        "codec": "h264",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "907524",
+        "duration": "10.000000",
+        "format_bit_rate": "919699",
+        "size": "1149624"
+      }
+    },
+    {
+      "category": "多效串联综合融合",
+      "effect_folder": "AB块状光粒顺序串联版",
+      "file": "character__AB-sequential-chain__12s-hevc.mp4",
+      "relative_path": "多效串联综合融合\\AB块状光粒顺序串联版\\character__AB-sequential-chain__12s-hevc.mp4",
+      "size_bytes": 13735213,
+      "probe": {
+        "codec": "hevc",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "360",
+        "video_bit_rate": "9144735",
+        "duration": "12.000000",
+        "format_bit_rate": "9156808",
+        "size": "13735213"
+      }
+    },
+    {
+      "category": "多效串联综合融合",
+      "effect_folder": "三效合并幅度三版",
+      "file": "character__5-combined-grand-wave__10s-hevc.mp4",
+      "relative_path": "多效串联综合融合\\三效合并幅度三版\\character__5-combined-grand-wave__10s-hevc.mp4",
+      "size_bytes": 1087914,
+      "probe": {
+        "codec": "hevc",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "858064",
+        "duration": "10.000000",
+        "format_bit_rate": "870331",
+        "size": "1087914"
+      }
+    },
+    {
+      "category": "多效串联综合融合",
+      "effect_folder": "块面拖尾游丝光尾-八秒60帧版",
+      "file": "character__wisp-block-tail__8s-720p60-hevc.mp4",
+      "relative_path": "多效串联综合融合\\块面拖尾游丝光尾-八秒60帧版\\character__wisp-block-tail__8s-720p60-hevc.mp4",
+      "size_bytes": 4893717,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "frames": "480",
+        "video_bit_rate": "4886946",
+        "duration": "8.000000",
+        "format_bit_rate": "4893717",
+        "size": "4893717"
+      }
+    },
+    {
+      "category": "多效串联综合融合",
+      "effect_folder": "轨道块影环绕扫光-八秒60帧版",
+      "file": "character__orbit-block-sweep__8s-720p60-hevc.mp4",
+      "relative_path": "多效串联综合融合\\轨道块影环绕扫光-八秒60帧版\\character__orbit-block-sweep__8s-720p60-hevc.mp4",
+      "size_bytes": 6056729,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "frames": "480",
+        "video_bit_rate": "6049942",
+        "duration": "8.000000",
+        "format_bit_rate": "6056729",
+        "size": "6056729"
+      }
+    },
+    {
+      "category": "多效串联综合融合",
+      "effect_folder": "镜像块状游丝环绕扫光-十六秒版",
+      "file": "character__10-mirror-block-wisp-orbit-sweep__16s-720p-900k-hevc.mp4",
+      "relative_path": "多效串联综合融合\\镜像块状游丝环绕扫光-十六秒版\\character__10-mirror-block-wisp-orbit-sweep__16s-720p-900k-hevc.mp4",
+      "size_bytes": 1679545,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "480",
+        "video_bit_rate": "827948",
+        "duration": "16.000000",
+        "format_bit_rate": "839772",
+        "size": "1679545"
+      }
+    },
+    {
+      "category": "推荐特效",
+      "effect_folder": "人物微动加强三版",
+      "file": "character__5-motion-drift-head-wave-1000k__10s-hevc.mp4",
+      "relative_path": "推荐特效\\人物微动加强三版\\character__5-motion-drift-head-wave-1000k__10s-hevc.mp4",
+      "size_bytes": 1265518,
+      "probe": {
+        "codec": "hevc",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "1000147",
+        "duration": "10.000000",
+        "format_bit_rate": "1012414",
+        "size": "1265518"
+      }
+    },
+    {
+      "category": "推荐特效",
+      "effect_folder": "晨光金瓣花瓣-八秒版",
+      "file": "character__mist-03-warm-dawn-golden-petals__8s-720p-hq-hevc.mp4",
+      "relative_path": "推荐特效\\晨光金瓣花瓣-八秒版\\character__mist-03-warm-dawn-golden-petals__8s-720p-hq-hevc.mp4",
+      "size_bytes": 2308386,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "2304524",
+        "duration": "8.000000",
+        "format_bit_rate": "2308386",
+        "size": "2308386"
+      }
+    },
+    {
+      "category": "推荐特效",
+      "effect_folder": "游丝弧带层次扫光-八秒60帧版",
+      "file": "character__wisp-arc-ribbon__8s-720p60-hevc.mp4",
+      "relative_path": "推荐特效\\游丝弧带层次扫光-八秒60帧版\\character__wisp-arc-ribbon__8s-720p60-hevc.mp4",
+      "size_bytes": 6262763,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "frames": "480",
+        "video_bit_rate": "6255960",
+        "duration": "8.000000",
+        "format_bit_rate": "6262763",
+        "size": "6262763"
+      }
+    },
+    {
+      "category": "柔光雾霭散景",
+      "effect_folder": "星河流萤极光-八秒版",
+      "file": "character__mist-02-galaxy-firefly-river__8s-720p-hq-hevc.mp4",
+      "relative_path": "柔光雾霭散景\\星河流萤极光-八秒版\\character__mist-02-galaxy-firefly-river__8s-720p-hq-hevc.mp4",
+      "size_bytes": 2394335,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "2390473",
+        "duration": "8.000000",
+        "format_bit_rate": "2394335",
+        "size": "2394335"
+      }
+    },
+    {
+      "category": "柔光雾霭散景",
+      "effect_folder": "暖雾轮廓散景上浮-八秒版",
+      "file": "character__03-rim-flake-bokeh-rise__8s-720p-900k-hevc.mp4",
+      "relative_path": "柔光雾霭散景\\暖雾轮廓散景上浮-八秒版\\character__03-rim-flake-bokeh-rise__8s-720p-900k-hevc.mp4",
+      "size_bytes": 933427,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "920859",
+        "duration": "8.000000",
+        "format_bit_rate": "933427",
+        "size": "933427"
+      }
+    },
+    {
+      "category": "柔光雾霭散景",
+      "effect_folder": "柔雾散景低幅柔光-八秒60帧版",
+      "file": "character__bokeh-soft-mist__8s-720p60-hevc.mp4",
+      "relative_path": "柔光雾霭散景\\柔雾散景低幅柔光-八秒60帧版\\character__bokeh-soft-mist__8s-720p60-hevc.mp4",
+      "size_bytes": 6335926,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "60/1",
+        "frames": "480",
+        "video_bit_rate": "6329123",
+        "duration": "8.000000",
+        "format_bit_rate": "6335926",
+        "size": "6335926"
+      }
+    },
+    {
+      "category": "柔光雾霭散景",
+      "effect_folder": "琉璃水镜涟漪-八秒版",
+      "file": "character__mist-04-glass-water-mirror-moon__8s-720p-hq-hevc.mp4",
+      "relative_path": "柔光雾霭散景\\琉璃水镜涟漪-八秒版\\character__mist-04-glass-water-mirror-moon__8s-720p-hq-hevc.mp4",
+      "size_bytes": 2543386,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "2539524",
+        "duration": "8.000000",
+        "format_bit_rate": "2543386",
+        "size": "2543386"
+      }
+    },
+    {
+      "category": "柔光雾霭散景",
+      "effect_folder": "霓虹流光散景-八秒版",
+      "file": "character__mist-05-neon-night-light-wings__8s-720p-hq-hevc.mp4",
+      "relative_path": "柔光雾霭散景\\霓虹流光散景-八秒版\\character__mist-05-neon-night-light-wings__8s-720p-hq-hevc.mp4",
+      "size_bytes": 2558703,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "2554841",
+        "duration": "8.000000",
+        "format_bit_rate": "2558703",
+        "size": "2558703"
+      }
+    },
+    {
+      "category": "波浪流体与轻故障",
+      "effect_folder": "微风故障流体-八秒慢版",
+      "file": "character__9-breeze-glitch-fluid-petal-mirror__8s-720p-900k-hevc.mp4",
+      "relative_path": "波浪流体与轻故障\\微风故障流体-八秒慢版\\character__9-breeze-glitch-fluid-petal-mirror__8s-720p-900k-hevc.mp4",
+      "size_bytes": 922415,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "909847",
+        "duration": "8.000000",
+        "format_bit_rate": "922415",
+        "size": "922415"
+      }
+    },
+    {
+      "category": "波浪流体与轻故障",
+      "effect_folder": "流体波纹色散版",
+      "file": "character__5-fluid-waves__10s-1000k.mp4",
+      "relative_path": "波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4",
+      "size_bytes": 1131939,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "300",
+        "video_bit_rate": "893350",
+        "duration": "10.000000",
+        "format_bit_rate": "905551",
+        "size": "1131939"
+      }
+    },
+    {
+      "category": "粒子弧线与花瓣碎片",
+      "effect_folder": "块状流体花瓣-八秒慢版",
+      "file": "character__1-block-fluid-petal__8s-720p-900k-hevc.mp4",
+      "relative_path": "粒子弧线与花瓣碎片\\块状流体花瓣-八秒慢版\\character__1-block-fluid-petal__8s-720p-900k-hevc.mp4",
+      "size_bytes": 904669,
+      "probe": {
+        "codec": "hevc",
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "892101",
+        "duration": "8.000000",
+        "format_bit_rate": "904669",
+        "size": "904669"
+      }
+    },
+    {
+      "category": "粒子弧线与花瓣碎片",
+      "effect_folder": "弧形像素汇聚版",
+      "file": "particle-assemble__accepted.mp4",
+      "relative_path": "粒子弧线与花瓣碎片\\弧形像素汇聚版\\particle-assemble__accepted.mp4",
+      "size_bytes": 4566385,
+      "probe": {
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "240",
+        "video_bit_rate": "4554215",
+        "duration": "8.000000",
+        "format_bit_rate": "4566385",
+        "size": "4566385"
+      }
+    },
+    {
+      "category": "粒子弧线与花瓣碎片",
+      "effect_folder": "径向碎片扩散回收版",
+      "file": "character__2-radial-shatter__5s-2x-hevc-1100k.mp4",
+      "relative_path": "粒子弧线与花瓣碎片\\径向碎片扩散回收版\\character__2-radial-shatter__5s-2x-hevc-1100k.mp4",
+      "size_bytes": 651368,
+      "probe": {
+        "codec": "hevc",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "150",
+        "video_bit_rate": "1028808",
+        "duration": "5.000000",
+        "format_bit_rate": "1042188",
+        "size": "651368"
+      }
+    },
+    {
+      "category": "粒子弧线与花瓣碎片",
+      "effect_folder": "慢散快收周期B",
+      "file": "cycle-B-slow-drift-fast-depth-back-hevc.mp4",
+      "relative_path": "粒子弧线与花瓣碎片\\慢散快收周期B\\cycle-B-slow-drift-fast-depth-back-hevc.mp4",
+      "size_bytes": 1083897,
+      "probe": {
+        "codec": "hevc",
+        "width": 1918,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": "225",
+        "video_bit_rate": "1143493",
+        "duration": "7.500000",
+        "format_bit_rate": "1156156",
+        "size": "1083897"
+      }
+    }
+  ],
+  "scripts": [
+    {
+      "file": "check_mist_motion_continuity.py",
+      "lines": 40,
+      "imports": [
+        "import json",
+        "import subprocess",
+        "from pathlib import Path",
+        "import numpy as np"
+      ],
+      "constants": {
+        "OUT": "Path(r\"J:\\壁纸大全\\wallpaper effects\\animated-mist-five-fusion\")",
+        "NO_WINDOW": "0x08000000 | 0x00000200"
+      },
+      "functions": [],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects\\animated-mist-five-fusion",
+        "*.mp4"
+      ]
+    },
+    {
+      "file": "render_ab_sequential_chain.py",
+      "lines": 254,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image, ImageDraw",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-ab-sequential-chain'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-ab-sequential-chain'",
+        "FPS": "30",
+        "DURATION": "12.0",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "HOLD_A_START": "0.35",
+        "A_DISPERSE": "2.15",
+        "A_RESTORE": "2.6",
+        "BRIDGE": "0.65",
+        "B_DISPERSE": "2.25",
+        "B_RESTORE": "3.5",
+        "HOLD_B_END": "0.5",
+        "A_START": "HOLD_A_START",
+        "A_PEAK": "A_START + A_DISPERSE",
+        "A_END": "A_PEAK + A_RESTORE",
+        "B_START": "A_END + BRIDGE",
+        "B_PEAK": "B_START + B_DISPERSE",
+        "B_END": "B_PEAK + B_RESTORE",
+        "END": "B_END + HOLD_B_END"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "clamp01",
+        "ease_out_cubic",
+        "ease_in_out_cubic",
+        "smoothstep",
+        "phase_state",
+        "block_delay",
+        "block_scatter",
+        "build_blocks",
+        "render_frame",
+        "render_mp4",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__AB-sequential-chain__12s-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_assemble_tweaks.py",
+      "lines": 188,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image, ImageDraw, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-assemble-tweaks'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-assemble-tweaks'",
+        "FPS": "30",
+        "DURATION": "10",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "TARGET_BITRATE": "'1000k'",
+        "VARIANTS": "[('A-full-restore', '像素汇聚：首尾完整还原原图，弧形回收'), ('B-glow-orbit', '像素汇聚：光粒轨道环绕，完整还原原图'), ('C-slow-rise', '像素汇聚：慢起慢落与轻微视差，完整还原原图')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "load_arr",
+        "smooth_cycle",
+        "eased",
+        "vignette",
+        "assemble_blocks",
+        "add_overlay",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "__10s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "render_block_assemble_strengthened.py",
+      "lines": 178,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-block-assemble-strengthened'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-block-assemble-strengthened'",
+        "FPS": "30",
+        "DURATION": "10",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "TARGET_BITRATE": "'1000k'",
+        "VARIANTS": "[('A-original-strengthened', '保留原始块状汇聚动感，首尾帧完整还原'), ('C-better-arc-and-tail', '弧线偏移和残影增强，尾帧强制归零还原')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "load_arr",
+        "cycle",
+        "vignette",
+        "restore_guard",
+        "blocks_assemble",
+        "add_ghost",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "__10s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "render_combined.py",
+      "lines": 285,
+      "imports": [
+        "from pathlib import Path",
+        "import argparse",
+        "import math",
+        "import random",
+        "import subprocess",
+        "import cv2",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BASE": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png\")",
+        "SOURCE": "Path(r\"D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4\")",
+        "ROOT": "Path(r\"D:\\静图变动图\\videos\\07-多效串联综合融合\\三效合并幅度三版\")",
+        "WORK": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\07-多效串联综合融合\\三效合并幅度三版\\render-work\")",
+        "N": "300",
+        "PRESETS": "{\n    \"light\": {\n        \"label\": \"light\", \"wave\": 3.0, \"chroma\": 1.4, \"mist\": 0.22,\n        \"zoom\": 0.0015, \"particles\": make_particles(28, 901, 8),\n        \"particleAlpha\": 0.36, \"halo\": 0.20, \"core\": 0.24,\n        \"file\": \"character__5-combined-light-wave__10s-hevc.mp4\",\n    },\n    \"medium\": {\n        \"label\": \"medium\", \"wave\": 5.0, \"chroma\": 2.3, \"mist\": 0.28,\n        \"zoom\": 0.0022, \"particles\": make_particles(38, 902, 10),\n        \"particleAlpha\": 0.48, \"halo\": 0.27, \"core\": 0.31,\n        \"file\": \"character__5-combined-medium-wave__10s-hevc.mp4\",\n    },\n    \"grand\": {\n        \"label\": \"grand\", \"wave\": 7.2, \"chroma\": 3.2, \"mist\": 0.34,\n        \"zoom\": 0.003, \"particles\": make_particles(50, 903, 12),\n        \"particleAlpha\": 0.60, \"halo\": 0.34, \"core\": 0.38,\n        \"file\": \"character__5-combined-grand-wave__10s-hevc.mp4\",\n    },\n}"
+      },
+      "functions": [
+        "imread_unicode",
+        "imwrite_unicode",
+        "smoothstep",
+        "timing",
+        "fast_blur",
+        "warp_breath",
+        "wave_displace",
+        "shift_channel",
+        "chroma_outside",
+        "mist_overlay",
+        "make_particles",
+        "particles_overlay",
+        "streak_overlay",
+        "render_frame",
+        "pilot",
+        "encode_scheme",
+        "render"
+      ],
+      "classes": [
+        "Particle"
+      ],
+      "args": [
+        "parser.add_argument(\"mode\", choices=[\"pilot\", \"render\"])"
+      ],
+      "interesting_strings": [
+        "D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png",
+        "D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4",
+        "D:\\静图变动图\\videos\\07-多效串联综合融合\\三效合并幅度三版",
+        "D:\\静图变动图\\制作设计\\成片档案\\07-多效串联综合融合\\三效合并幅度三版\\render-work",
+        "character__5-combined-light-wave__10s-hevc.mp4",
+        "character__5-combined-medium-wave__10s-hevc.mp4",
+        "character__5-combined-grand-wave__10s-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_head_1000k.py",
+      "lines": 301,
+      "imports": [
+        "from pathlib import Path",
+        "import argparse",
+        "import math",
+        "import random",
+        "import subprocess",
+        "import cv2",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BASE": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png\")",
+        "SOURCE": "Path(r\"D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4\")",
+        "ROOT": "Path(r\"D:\\静图变动图\\videos\\03-人物微动与视差漂移\\drift-head-1000k\")",
+        "WORK": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\03-人物微动与视差漂移\\drift-head-1000k\\render-work\")",
+        "N": "300",
+        "PRESETS": "{\n    \"drift-head-1000k\": {\n        \"file\": \"character__5-motion-drift-head-wave-1000k__10s-hevc.mp4\",\n        \"wave\": 9.2, \"midWave\": 4.0, \"headWave\": 3.2, \"chroma\": 3.0, \"mist\": 0.33,\n        \"zoom\": 0.005, \"rot\": 0.45, \"dx\": 4.0, \"dy\": 2.2, \"ripple\": 2.0,\n        \"particles\": make_particles(50, 1102, 12), \"particleAlpha\": 0.62,\n        \"halo\": 0.34, \"core\": 0.38, \"streaks\": 3, \"phase\": 1.7,\n    },\n}"
+      },
+      "functions": [
+        "imread_unicode",
+        "imwrite_unicode",
+        "smoothstep",
+        "timing",
+        "fast_blur",
+        "character_motion",
+        "background_wave",
+        "shift_channel",
+        "chroma_outside",
+        "mist_overlay",
+        "make_particles",
+        "particles_overlay",
+        "streak_overlay",
+        "render_frame",
+        "pilot",
+        "encode_scheme",
+        "render"
+      ],
+      "classes": [
+        "Particle"
+      ],
+      "args": [
+        "parser.add_argument(\"mode\", choices=[\"pilot\", \"render\"])"
+      ],
+      "interesting_strings": [
+        "D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png",
+        "D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4",
+        "D:\\静图变动图\\videos\\03-人物微动与视差漂移\\drift-head-1000k",
+        "D:\\静图变动图\\制作设计\\成片档案\\03-人物微动与视差漂移\\drift-head-1000k\\render-work",
+        "character__5-motion-drift-head-wave-1000k__10s-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_mist_five_fusion.py",
+      "lines": 587,
+      "imports": [
+        "import argparse",
+        "import json",
+        "import math",
+        "import subprocess",
+        "import time",
+        "from io import BytesIO",
+        "from pathlib import Path",
+        "import cv2",
+        "import numpy as np",
+        "from PIL import Image, ImageDraw, ImageFilter, ImageChops"
+      ],
+      "constants": {
+        "SRC_IMAGE": "Path(r\"J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png\")",
+        "OUT": "Path(r\"J:\\壁纸大全\\wallpaper effects\\animated-mist-five-fusion\")",
+        "BUILD": "Path(r\"C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat\\mist-five-fusion\")",
+        "QA": "BUILD / \"qa\"",
+        "LOG_DIR": "BUILD / \"logs\"",
+        "RESULT": "BUILD / \"render-result-mist-five-fusion.json\"",
+        "FPS": "30",
+        "DURATION": "8.0",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "NO_WINDOW": "0x08000000 | 0x00000200",
+        "UU": "(xx_g / W).astype(np.float32)",
+        "VV": "(yy_g / H).astype(np.float32)",
+        "LU": "(lx_g / LW).astype(np.float32)",
+        "LV": "(ly_g / LH).astype(np.float32)",
+        "FACE_MASK": "ellipse_mask(UU, VV, 0.50, 0.405, 0.145, 0.205, 16)",
+        "BODY_MASK": "ellipse_mask(UU, VV, 0.50, 0.58, 0.245, 0.39, 26)",
+        "SUBJECT_MASK": "np.clip(FACE_MASK * 0.92 + BODY_MASK * 0.62, 0.0, 1.0)",
+        "OUTSIDE_MASK": "1.0 - SUBJECT_MASK",
+        "PARTICLE_KEEP": "np.clip(1.0 - FACE_MASK * 0.94 - BODY_MASK * 0.34, 0.10, 1.0)",
+        "PARTICLE_KEEP_IMG": "Image.fromarray((PARTICLE_KEEP * 255).astype(np.uint8), \"L\")",
+        "WIDE_RIM": "ellipse_mask(UU, VV, 0.50, 0.50, 0.31, 0.47, 20)",
+        "INNER_RIM": "ellipse_mask(UU, VV, 0.50, 0.50, 0.255, 0.405, 18)",
+        "RIM_MASK": "np.clip(WIDE_RIM - INNER_RIM * 0.82, 0.0, 1.0)",
+        "RIM_LEFT_W": "np.clip(0.62 + 0.55 * (0.52 - UU), 0.18, 1.0)",
+        "RIM_RIGHT_W": "np.clip(0.62 + 0.55 * (UU - 0.48), 0.18, 1.0)",
+        "VIGNETTE": "(1.0 - np.clip((_vd - 0.56) / 0.46, 0, 1) * 0.24).astype(np.float32)",
+        "L_OUTSIDE": "cv2.resize(OUTSIDE_MASK, (LW, LH), interpolation=cv2.INTER_LINEAR)",
+        "L_RIM": "cv2.resize(RIM_MASK, (LW, LH), interpolation=cv2.INTER_LINEAR)",
+        "L_RIM_LW": "cv2.resize(RIM_LEFT_W, (LW, LH), interpolation=cv2.INTER_LINEAR)",
+        "L_RIM_RW": "cv2.resize(RIM_RIGHT_W, (LW, LH), interpolation=cv2.INTER_LINEAR)",
+        "VARIANTS": "[{'tag': '01-moon-flower-snow', 'seed': 8101, 'gain': (0.88, 0.95, 1.08), 'offset': (2, 5, 12), 'fog_color': (116, 158, 214), 'fog_alpha': 0.24, 'rim_left': (92, 178, 255), 'rim_right': (214, 232, 255), 'rays': True, 'ray_center': (0.82, 0.12), 'ray_count': 10, 'ray_color': (178, 214, 255), 'ray_alpha': 0.2, 'ribbons': 1, 'ribbon_colors': [(190, 224, 255)], 'ribbon_alpha': 38, 'petal_color': (238, 246, 255), 'particle_colors': [(210, 232, 255), (255, 232, 246), (255, 246, 218), (190, 246, 255)],",
+        "GRADE": "{v[\"tag\"]: make_grade(v) for v in VARIANTS}",
+        "RIM_COLOR": "{v[\"tag\"]: make_rim_color(v) for v in VARIANTS}",
+        "PARTICLE_STATE": "{v[\"tag\"]: make_particle_state(v[\"seed\"]) for v in VARIANTS}"
+      },
+      "functions": [
+        "ellipse_mask",
+        "load_base",
+        "clamp01",
+        "smoothstep",
+        "phase",
+        "story",
+        "halo",
+        "camera_fluid_remap",
+        "make_grade",
+        "add_fog",
+        "add_rays",
+        "add_caustics",
+        "add_ripples",
+        "add_sweep",
+        "make_rim_color",
+        "add_rim",
+        "make_particle_state",
+        "mask_layer",
+        "draw_ribbons",
+        "draw_light_wings",
+        "draw_particles",
+        "render_frame",
+        "run_no_window",
+        "probe",
+        "contact_sheet",
+        "render_video",
+        "bench",
+        "main"
+      ],
+      "classes": [],
+      "args": [
+        "parser.add_argument(\"--bench\", action=\"store_true\")",
+        "parser.add_argument(\"--only\", default=\"\")"
+      ],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png",
+        "J:\\壁纸大全\\wallpaper effects\\animated-mist-five-fusion",
+        "character__mist-",
+        "__8s-720p-hq-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_motion.py",
+      "lines": 301,
+      "imports": [
+        "from pathlib import Path",
+        "import argparse",
+        "import math",
+        "import random",
+        "import subprocess",
+        "import cv2",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BASE": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png\")",
+        "SOURCE": "Path(r\"D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4\")",
+        "ROOT": "Path(r\"D:\\静图变动图\\videos\\03-人物微动与视差漂移\\人物微动加强三版\")",
+        "WORK": "Path(r\"D:\\静图变动图\\制作设计\\成片档案\\03-人物微动与视差漂移\\人物微动加强三版\\render-work\")",
+        "N": "300",
+        "PRESETS": "{\n    \"breath\": {\n        \"file\": \"character__5-motion-breath-wave__10s-hevc.mp4\",\n        \"wave\": 7.8, \"chroma\": 2.6, \"mist\": 0.30,\n        \"zoom\": 0.004, \"rot\": 0.35, \"dx\": 2.5, \"dy\": 1.8, \"ripple\": 1.6,\n        \"particles\": make_particles(42, 1101, 11), \"particleAlpha\": 0.56,\n        \"halo\": 0.30, \"core\": 0.34, \"streaks\": 2, \"phase\": 0.0,\n    },\n    \"drift\": {\n        \"file\": \"character__5-motion-drift-wave__10s-hevc.mp4\",\n        \"wave\": 9.2, \"chroma\": 3.0, \"mist\": 0.33,\n        \"zoom\": 0.005, \"rot\": 0.45, \"dx\": 4.0, \"dy\": 2.2, \"ripple\": 2.0,\n        \"particles\": make_particles(50, 1102, 12), \"particleAlpha\": 0.62,\n        \"halo\": 0.34, \"core\": 0.38, \"streaks\": 3, \"phase\": 1.7,\n    },\n    \"relax\": {\n        \"file\": \"character__5-motion-relax-wave__10s-hevc.mp4\",\n        \"wave\": 10.5, \"chroma\": 3.4, \"mist\": 0.36,\n        \"zoom\": 0.006, \"rot\": 0.50, \"dx\": 3.2, \"dy\": 2.6, \"ripple\": 2.4,\n        \"particles\": make_particles(56, 1103, 13), \"particleAlpha\": 0.66,\n        \"halo\": 0.38, \"core\": 0.42, \"streaks\": 3, \"phase\": 3.1,\n    },\n}"
+      },
+      "functions": [
+        "imread_unicode",
+        "imwrite_unicode",
+        "smoothstep",
+        "timing",
+        "fast_blur",
+        "character_motion",
+        "background_wave",
+        "shift_channel",
+        "chroma_outside",
+        "mist_overlay",
+        "make_particles",
+        "particles_overlay",
+        "streak_overlay",
+        "render_frame",
+        "pilot",
+        "encode_scheme",
+        "render"
+      ],
+      "classes": [
+        "Particle"
+      ],
+      "args": [
+        "parser.add_argument(\"mode\", choices=[\"pilot\", \"render\"])"
+      ],
+      "interesting_strings": [
+        "D:\\静图变动图\\制作设计\\成片档案\\04-波浪流体与轻故障\\流体波纹色散版\\render-work\\base-frame-0.png",
+        "D:\\静图变动图\\videos\\04-波浪流体与轻故障\\流体波纹色散版\\character__5-fluid-waves__10s-1000k.mp4",
+        "D:\\静图变动图\\videos\\03-人物微动与视差漂移\\人物微动加强三版",
+        "D:\\静图变动图\\制作设计\\成片档案\\03-人物微动与视差漂移\\人物微动加强三版\\render-work",
+        "character__5-motion-breath-wave__10s-hevc.mp4",
+        "character__5-motion-drift-wave__10s-hevc.mp4",
+        "character__5-motion-relax-wave__10s-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_multi_effect_ten_slow.py",
+      "lines": 469,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil, sys",
+        "from PIL import Image, ImageDraw",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-multi-effect-ten-slow-16s'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-multi-effect-ten-slow-16s'",
+        "QA": "BUILD / 'qa-multi-effect-ten-slow-16s'",
+        "RESULT": "BUILD / 'render-result-multi-effect-ten-slow-16s.json'",
+        "FPS": "30",
+        "DURATION": "16.0",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "TARGET_BITRATE": "'900k'",
+        "MAX_BITRATE": "'1040k'",
+        "BUF_SIZE": "'1100k'",
+        "VIDEO_BITRATE_LIMIT": "1100000",
+        "FORMAT_BITRATE_LIMIT": "1100000",
+        "SEGMENT": "3.2",
+        "FADE": "1.25",
+        "SLOW": "0.38",
+        "INTRO_HOLD": "0.9",
+        "VARIANTS": "[('1-block-fluid-petal-orbit-breeze', ['block', 'fluid', 'petal', 'orbit', 'breeze'], 1101), ('2-mirror-breeze-glow-petal-sweep', ['mirror', 'breeze', 'glow', 'petal', 'sweep'], 1202), ('3-fluid-sweep-orbit-wisp-petal', ['fluid', 'sweep', 'orbit', 'wisp', 'petal'], 1303), ('4-block-breeze-petal-glitch-glow', ['block', 'breeze', 'petal', 'glitch', 'glow'], 1404), ('5-mirror-fluid-sweep-glow-orbit', ['mirror', 'fluid', 'sweep', 'glow', 'orbit'], 1505), ('6-petal-orbit-breeze-block-wisp', ['petal',"
+      },
+      "functions": [
+        "source_image",
+        "clamp01",
+        "smoothstep",
+        "segment_weight",
+        "load_base",
+        "vignette",
+        "ambient_zoom",
+        "ambient_wave",
+        "draw_particles",
+        "block_effect",
+        "fluid_effect",
+        "mirror_effect",
+        "glitch_effect",
+        "punch_effect",
+        "breeze_effect",
+        "sweep_effect",
+        "glow_effect",
+        "render_effect",
+        "render_frame",
+        "probe",
+        "extract_frame",
+        "render_variant",
+        "preview_contacts",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "__16s-720p-900k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_natural_restore_mirror.py",
+      "lines": 178,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-strengthened-natural-restore-mirror'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-natural-restore-mirror'",
+        "FPS": "30",
+        "DURATION": "8",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "TARGET_BITRATE": "'1000k'",
+        "VARIANTS": "[('A-natural-restore', 'A 原始块状汇聚：前段稍快，结尾用原图交叉淡化自然还原'), ('B-natural-slow-landing', 'B 慢速落地：中段回收更稳，结尾完整原图稳定段更长'), ('C-natural-arc-landing', 'C 弧线偏移：保留弧线动感，结尾弧线和残影同步归零后还原')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "load_arr",
+        "motion_curve",
+        "restore_weight",
+        "blocks_assemble",
+        "add_ghost",
+        "vignette",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "render_orbit_block_sweep_8s60.py",
+      "lines": 760,
+      "imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "import ctypes",
+        "import json",
+        "import math",
+        "import subprocess",
+        "import sys",
+        "from pathlib import Path",
+        "import cv2",
+        "import numpy as np",
+        "from PIL import Image, ImageDraw"
+      ],
+      "constants": {
+        "SRC": "Path(r\"J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png\")",
+        "ROOT": "Path(r\"D:\\静图变动图\\候选重做-07融合丝滑三版-20261226\")",
+        "VIDEO_ROOT": "ROOT / \"videos\" / \"07-多效串联综合融合\"",
+        "QA_ROOT": "ROOT / \"制作设计\" / \"qa\"",
+        "LOG_ROOT": "ROOT / \"logs\"",
+        "FPS": "60",
+        "DURATION": "8.0",
+        "FRAMES": "int(round(FPS * DURATION))",
+        "SS": "2",
+        "NO_WINDOW_FLAGS": "0x08000000 | 0x00000200",
+        "VARIANTS": "[{'key': 'block-sweep-wisp', 'folder': '01-弧块扫光游丝同轨', 'title': '弧块扫光游丝同轨', 'seed': 4101, 'extra': 'wisp'}, {'key': 'orbit-block-sweep', 'folder': '02-轨道块影环绕扫光', 'title': '轨道块影环绕扫光', 'seed': 4202, 'extra': 'orbit'}, {'key': 'depth-block-bokeh-sweep', 'folder': '03-景深块面散景扫光', 'title': '景深块面散景扫光', 'seed': 4303, 'extra': 'bokeh'}]",
+        "BASE_PIL": "Image.open(SRC).convert(\"RGB\").resize((W, H), Image.Resampling.LANCZOS)",
+        "BASE_RGB": "np.asarray(BASE_PIL).astype(np.float32)",
+        "VIGNETTE": "np.stack(\n    [1 - _dark * 0.13, 1 - _dark * 0.13, 1 - _dark * 0.10], axis=-1\n).astype(np.float32)",
+        "BASE_VIGNETTED": "BASE_RGB * VIGNETTE",
+        "OUTSIDE_SUBJECT": "np.clip((_dprot - 0.72) / 0.72, 0.0, 1.0).astype(np.float32)",
+        "DIAG": "_u + 0.55 * _v"
+      },
+      "functions": [
+        "suppress_error_dialogs",
+        "clamp01",
+        "smooth",
+        "smoother",
+        "timeline",
+        "ellipse_point",
+        "bezier2",
+        "hidden_startupinfo",
+        "run_hidden",
+        "feather_alpha",
+        "build_tiles",
+        "warp_tile",
+        "render_blocks",
+        "apply_sweep",
+        "new_ss_layer",
+        "finish_ss_layer",
+        "glow_composite",
+        "draw_trail",
+        "build_wisps",
+        "render_wisps",
+        "build_orbit",
+        "render_orbit",
+        "build_bokeh",
+        "render_bokeh",
+        "parallax_base",
+        "build_state",
+        "render_frame",
+        "make_preview",
+        "ffprobe_json",
+        "motion_metrics",
+        "render_video",
+        "main"
+      ],
+      "classes": [],
+      "args": [
+        "parser.add_argument(\"--preview\", action=\"store_true\")",
+        "parser.add_argument(\"--only\", nargs=\"*\", default=[v[\"key\"] for v in VARIANTS])"
+      ],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png",
+        "D:\\静图变动图\\候选重做-07融合丝滑三版-20261226",
+        "character__",
+        "__8s-720p60-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_rim_smooth_three.py",
+      "lines": 314,
+      "imports": [
+        "import importlib.util, subprocess, json, shutil, math",
+        "from pathlib import Path",
+        "from PIL import Image, ImageDraw, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "SRC": "ten.SRC",
+        "OUT": "SRC / 'animated-wallpaper-rim-smooth-three'",
+        "FRAMES": "BUILD / 'frames-rim-smooth-three'",
+        "QA": "BUILD / 'qa-rim-smooth-three'",
+        "FPS": "30",
+        "T": "8.0",
+        "FRAMES_COUNT": "int(round(FPS * T))",
+        "TARGET_BITRATE": "ten.TARGET_BITRATE",
+        "MAX_BITRATE": "ten.MAX_BITRATE",
+        "BUF_SIZE": "ten.BUF_SIZE",
+        "VIDEO_LIMIT": "ten.VIDEO_BITRATE_LIMIT",
+        "FORMAT_LIMIT": "ten.FORMAT_BITRATE_LIMIT",
+        "MASK": "np.asarray(Image.fromarray((_mask * 255).astype(np.uint8), 'L')\n                  .filter(ImageFilter.GaussianBlur(radius=18)), dtype=np.float32) / 255.0",
+        "_MASK_BLUR": "np.asarray(Image.fromarray((_mask * 255).astype(np.uint8), 'L')\n                        .filter(ImageFilter.GaussianBlur(radius=12)), dtype=np.float32) / 255.0",
+        "RIM": "np.clip(MASK - _MASK_BLUR, 0, 1)",
+        "TAIL_LEN": "2.8",
+        "MID_IN": "3.4",
+        "MID_LEN": "1.5",
+        "VARIANTS": "[\n    Variant('01-rim-flake-mote-rise', 7201, 'mote'),\n    Variant('02-rim-flake-warm-ribbon', 7202, 'ribbon'),\n    Variant('03-rim-flake-bokeh-rise', 7203, 'bokeh'),\n]"
+      },
+      "functions": [
+        "clamp01",
+        "smoothstep",
+        "env",
+        "mid_weight",
+        "fog_veil",
+        "sheen_sweep",
+        "ribbon_rows",
+        "rim_highlight",
+        "frost_flakes",
+        "translucent_bokeh",
+        "flow_ribbon",
+        "rising_motes",
+        "render_mp4",
+        "main"
+      ],
+      "classes": [
+        "Variant"
+      ],
+      "args": [],
+      "interesting_strings": [
+        "character__",
+        "__8s-720p-900k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_shatter_restore_cycle_v2.py",
+      "lines": 331,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image, ImageDraw, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-shatter-restore-cycle-v2-slow-out-fast-back'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-shatter-restore-cycle-v2'",
+        "FPS": "30",
+        "DURATION": "7.5",
+        "FRAMES_COUNT": "int(FPS * DURATION)",
+        "TARGET_BITRATE": "'1000k'",
+        "HOLD_START": "0.5",
+        "OUT_TIME": "3.6",
+        "PEAK_HOLD": "0.25",
+        "BACK_TIME": "2.65",
+        "HOLD_END": "0.5",
+        "VARIANTS": "[('A-slow-out-fast-arc-back', '缓慢径向消散，快速弧线吸附回流'), ('B-slow-drift-fast-depth-back', '缓慢景深漂流消散，快速风向回收并提前恢复清晰')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "clamp01",
+        "ease_out_cubic",
+        "ease_in_out_cubic",
+        "smoothstep",
+        "timeline",
+        "build_blocks",
+        "block_scatter",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "render_six_wallpapers.py",
+      "lines": 282,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image, ImageDraw, ImageFilter, ImageChops",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-six-variants'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-six-variants'",
+        "FPS": "30",
+        "DURATION": "10",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "TARGET_BITRATE": "'1000k'",
+        "VARIANTS": "[('1-block-assemble', '像素碎片弧形汇聚/消散'), ('2-radial-shatter', '中心径向碎片扩散与回收'), ('3-petal-particles', '花瓣与光粒环绕漂浮'), ('4-mirror-puzzle', '镜像切片拼图开合'), ('5-fluid-waves', '流体波纹与色散扭曲'), ('6-cinematic-punch', '电影镜头冲击、辉光与速度残影')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "load_arr",
+        "cycle",
+        "vignette",
+        "blocks_assemble",
+        "radial_shatter",
+        "petal_particles",
+        "mirror_puzzle",
+        "fluid_waves",
+        "cinematic_punch",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "__10s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "render_smooth_light_soft.py",
+      "lines": 363,
+      "imports": [
+        "import importlib.util",
+        "import json",
+        "import math",
+        "import shutil",
+        "import subprocess",
+        "from io import BytesIO",
+        "from pathlib import Path",
+        "import numpy as np",
+        "from PIL import Image, ImageDraw, ImageFilter"
+      ],
+      "constants": {
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build\\parallax-smooth-light-three')",
+        "SRC_IMAGE": "Path(r'J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png')",
+        "OUT": "Path(r'J:\\壁纸大全\\wallpaper effects\\animated-parallax-six-smooth-light-three')",
+        "FRAMES": "BUILD / 'frames'",
+        "QA": "BUILD / 'qa'",
+        "RESULT": "BUILD / 'render-result-parallax-smooth-light.json'",
+        "FPS": "30",
+        "T": "6.0",
+        "SLOW_PERIOD": "6.0",
+        "LIGHT_PERIOD": "6.0",
+        "FRAMES_COUNT": "int(round(FPS * T))",
+        "TARGET_BITRATE": "'930k'",
+        "MAX_BITRATE": "'1060k'",
+        "BUF_SIZE": "'1100k'",
+        "LIMIT_BPS": "1100000",
+        "CENTER_MASK": "np.clip(1.0 - np.sqrt(((UU - 0.50) / 0.34) ** 2 + ((VV - 0.50) / 0.42) ** 2), 0, 1)",
+        "OUTSIDE_MASK": "1.0 - CENTER_MASK * 0.82",
+        "LAYERS": "build_layers(BASE_IMG)",
+        "VARIANTS": "[\n    Variant('012-smooth-light-calm', 6301, 0.008, (1.060, 1.040, 1.032), 0.38, 0.40, 0.28, 0.08, 18, False, 20, False),\n    Variant('012-smooth-light-balance', 6302, 0.010, (1.058, 1.038, 1.030), 0.44, 0.48, 0.32, 0.10, 24, True, 26, True),\n    Variant('012-smooth-light-soft', 6303, 0.012, (1.056, 1.036, 1.028), 0.48, 0.54, 0.36, 0.12, 28, True, 32, True),\n]"
+      },
+      "functions": [
+        "clamp01",
+        "smoothstep",
+        "load_base",
+        "build_layers",
+        "shift_layer",
+        "warm_band",
+        "cool_sweep",
+        "soft_fog",
+        "translucent_veil",
+        "draw_bokeh",
+        "draw_orbit",
+        "vignette",
+        "probe",
+        "render_mp4",
+        "preview_frames",
+        "main"
+      ],
+      "classes": [
+        "Variant"
+      ],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects\\微信图片_20241011190735_clear.png",
+        "J:\\壁纸大全\\wallpaper effects\\animated-parallax-six-smooth-light-three",
+        "character__",
+        "__6s-720p-930k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_v10_16s.py",
+      "lines": 100,
+      "imports": [
+        "import importlib.util, subprocess, json, shutil, math",
+        "from pathlib import Path",
+        "from PIL import Image, ImageDraw",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "NAME": "'10-mirror-block-wisp-orbit-sweep'",
+        "SCHEDULE": "['mirror', 'block', 'wisp', 'orbit', 'sweep']",
+        "SEED": "2010",
+        "DURATION": "16.0",
+        "FPS": "ten.FPS",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "OUT": "ten.OUT",
+        "FRAMES": "BUILD / 'frames-v10-16s'",
+        "QA": "BUILD / 'qa-v10-16s'"
+      },
+      "functions": [],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "character__",
+        "__16s-720p-900k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_v1_first_half.py",
+      "lines": 115,
+      "imports": [
+        "import importlib.util, subprocess, json, shutil, sys",
+        "from pathlib import Path",
+        "from PIL import Image, ImageDraw",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "DURATION": "8.0",
+        "FPS": "ten.FPS",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "SEGMENT": "DURATION / 3.0",
+        "FADE": "1.0",
+        "NAME": "'1-block-fluid-petal-first-half'",
+        "SCHEDULE": "['block', 'fluid', 'petal']",
+        "SEED": "1101",
+        "OUT": "ten.OUT",
+        "FRAMES": "BUILD / 'frames-v1-first-half'",
+        "QA": "BUILD / 'qa-v1-first-half'"
+      },
+      "functions": [],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "character__1-block-fluid-petal__8s-720p-900k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_v9_8s.py",
+      "lines": 116,
+      "imports": [
+        "import importlib.util, subprocess, json, shutil, math",
+        "from pathlib import Path",
+        "from PIL import Image, ImageDraw",
+        "import numpy as np"
+      ],
+      "constants": {
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "NAME": "'9-breeze-glitch-fluid-petal-mirror'",
+        "SCHEDULE": "['breeze', 'glitch', 'fluid', 'petal', 'mirror']",
+        "SEED": "1909",
+        "DURATION": "8.0",
+        "FPS": "ten.FPS",
+        "FRAMES_COUNT": "int(round(FPS * DURATION))",
+        "OUT": "ten.OUT",
+        "FRAMES": "BUILD / 'frames-v9-8s'",
+        "QA": "BUILD / 'qa-v9-8s'"
+      },
+      "functions": [],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "character__9-breeze-glitch-fluid-petal-mirror__8s-720p-900k-hevc.mp4",
+        "character__9-breeze-glitch-fluid-petal-mirror__16s-720p-900k-hevc.mp4"
+      ]
+    },
+    {
+      "file": "render_wallpaper_particle.py",
+      "lines": 179,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil, sys",
+        "from PIL import Image, ImageDraw, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-particle'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-particle'",
+        "FPS": "30",
+        "DURATION": "8",
+        "FRAMES_COUNT": "FPS * DURATION"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "ease_in_out",
+        "make_frame",
+        "aura_rgb",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "wukong__particle-assemble.mp4"
+      ]
+    },
+    {
+      "file": "render_wallpapers.py",
+      "lines": 252,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil, sys",
+        "from PIL import Image, ImageDraw, ImageFilter",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpapers-parallax'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-parallax'",
+        "FPS": "30",
+        "DURATION": "8",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "LAYER_CROP": "1.22",
+        "SAT_PUNCH": "0.16",
+        "CON_PUNCH": "0.1"
+      },
+      "functions": [
+        "run",
+        "load_image",
+        "safe_size",
+        "build_layers",
+        "shift_layer",
+        "make_parallax_frame",
+        "draw_particles",
+        "render_video",
+        "probe",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        ".mp4"
+      ]
+    },
+    {
+      "file": "repair_strengthened_tail.py",
+      "lines": 165,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, math, json, shutil",
+        "from PIL import Image",
+        "import numpy as np"
+      ],
+      "constants": {
+        "SRC": "Path(r'J:\\壁纸大全\\wallpaper effects')",
+        "OUT": "SRC / 'animated-wallpaper-block-assemble-strengthened'",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "FRAMES": "BUILD / 'frames-strengthened-tail-repair'",
+        "FPS": "30",
+        "DURATION": "10",
+        "FRAMES_COUNT": "FPS * DURATION",
+        "TARGET_BITRATE": "'1000k'",
+        "VARIANTS": "[('A-original-strengthened', '保留原始块状汇聚动感，首尾帧完整还原'), ('C-better-arc-and-tail', '弧线偏移和残影增强，尾帧强制归零还原')]"
+      },
+      "functions": [
+        "source_image",
+        "run",
+        "safe_size",
+        "load_arr",
+        "cycle",
+        "is_edge",
+        "blocks_assemble",
+        "add_ghost",
+        "vignette",
+        "render_frame",
+        "render_variant",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "J:\\壁纸大全\\wallpaper effects",
+        "character__",
+        "__10s-1000k.mp4"
+      ]
+    },
+    {
+      "file": "transcode_radial_2x_lowbitrate.py",
+      "lines": 134,
+      "imports": [
+        "from pathlib import Path",
+        "import subprocess, json, shutil",
+        "import numpy as np",
+        "from PIL import Image"
+      ],
+      "constants": {
+        "SRC_DIR": "Path(r'D:\\静图变动图\\videos\\02-粒子弧线与花瓣碎片\\径向碎片扩散回收版')",
+        "BACKUP": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build\\source-backup-radial-2x')",
+        "SRC": "BACKUP / 'character__2-radial-shatter__10s-1000k.mp4'",
+        "CURRENT": "SRC_DIR / 'character__2-radial-shatter__5s-2x-hevc.mp4'",
+        "HQ_BACKUP": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build\\high-quality-hevc-backup-radial-2x')",
+        "BUILD": "Path(r'C:\\Users\\Administrator\\DoubaoWork\\chats\\2026-12-11\\new-chat-1\\wallpaper-build')",
+        "STAGE": "BUILD / 'speed2-lowbitrate-radial'",
+        "OUT": "STAGE / 'character__2-radial-shatter__5s-2x-hevc-1100k.mp4'",
+        "LOG": "BUILD / 'radial-2x-lowbitrate-transcode.log'",
+        "TARGET_DURATION": "10.0 / 2.0",
+        "MAX_VIDEO_BITRATE": "1100000",
+        "TOLERANCE": "0.12"
+      },
+      "functions": [
+        "probe",
+        "extract_last_frame",
+        "main"
+      ],
+      "classes": [],
+      "args": [],
+      "interesting_strings": [
+        "D:\\静图变动图\\videos\\02-粒子弧线与花瓣碎片\\径向碎片扩散回收版",
+        "character__2-radial-shatter__10s-1000k.mp4",
+        "character__2-radial-shatter__5s-2x-hevc.mp4",
+        "character__2-radial-shatter__5s-2x-hevc-1100k.mp4"
+      ]
+    }
+  ]
+}
