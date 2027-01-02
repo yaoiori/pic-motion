@@ -18,9 +18,13 @@
 
 ## What pic-motion does
 
-把静态图片预览并渲染成动态壁纸 MP4，内置 25 款效果，它是一款轻量化、无硬件配置要求的简单便携图片壁纸制作工具，由 Python + PySide6 / Qt + Pillow 等组成，本地化程序生成。
+把静态图片渲染成视频，内置 25 款效果，它是一款轻量化、无硬件配置要求的简单便携图片壁纸制作工具，由 Python + PySide6 / Qt + Pillow 等组成，本地化程序生成。
 
 [Agent skills版本点击这里](https://github.com/yaoiori/pic-motion-agent)
+
+## 效果展示
+当前包含 **25 款效果、7 个分类**，支持 `1080p / 720p` 和 `16:9 / 4:3` 横版输出。
+
 
 ## 下载
 
@@ -38,16 +42,6 @@
 3. 点击“开始制作”；多张图片可加入批量队列。
 
 成品为 MP4 视频，保存在你选择的输出目录。软件不覆盖源图，也不会自动修改 Windows 桌面壁纸。
-
-## 效果预览
-
-当前包含 **25 款效果、7 个分类**，支持 `1080p / 720p` 和 `16:9 / 4:3` 横版输出。
-
-| 晨光金瓣花瓣 | 人物微动加强 |
-| --- | --- |
-| ![晨光金瓣花瓣](assets/readme/effect-dawn-petals.jpg) | ![人物微动加强](assets/readme/effect-moonlight-wave.jpg) |
-| **星河流萤极光** | **流体波纹色散** |
-| ![星河流萤极光](assets/readme/effect-galaxy-firefly.jpg) | ![流体波纹色散](assets/readme/effect-stone-arch-flow.jpg) |
 
 ## 功能
 
