@@ -8,7 +8,13 @@
   <img alt="Local processing" src="https://img.shields.io/badge/Processing-Local-success?style=flat-square">
 </p>
 
+<div align="center">
+
 # 图片动效 pic-motion · 桌面版
+
+![pic-motion 首页界面：选择图片、设置输出目录、清晰度与比例，并进入效果分类](assets/readme/screen-home.png)
+
+</div>
 
 ## What pic-motion does
 
