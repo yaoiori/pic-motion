@@ -54,6 +54,14 @@ https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 
 便携版保留完整文件夹，不能只复制 EXE。
 
+## 让 Agent 安装
+
+把下面这句话发给支持联网和本机操作的 Agent：
+
+```text
+帮我安装 pic-motion 便携版：从 https://github.com/yaoiori/pic-motion/releases/latest 下载最新的 WallpaperMotionStudio-v*-portable-win64.zip，若 GitHub 下载慢就改用 README 里的备用下载地址，完整解压到当前用户的 %LOCALAPPDATA%\Programs 目录，使主程序位于 %LOCALAPPDATA%\Programs\WallpaperMotionStudio\WallpaperMotionStudio.exe，创建桌面快捷方式，并确认主程序和 _internal 目录完整；不要下载 Setup 安装包，也不要安装 Python 或 Git。
+```
+
 ## 使用
 
 1. 选择、拖入图片，或直接按 `Ctrl + V` 粘贴。
