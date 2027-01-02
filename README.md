@@ -8,19 +8,23 @@
   <img alt="Local processing" src="https://img.shields.io/badge/Processing-Local-success?style=flat-square">
 </p>
 
-<div align="center">
-
 # 图片动效 pic-motion · 桌面版
 
-**把静态图片变成可预览、可渲染的动态壁纸视频。**
+**选一张图片，挑一个效果，先预览，再导出动态壁纸视频。**
 
-[下载最新版](https://github.com/yaoiori/pic-motion/releases/latest) ·
-[使用说明](#使用) ·
-[反馈问题](https://github.com/yaoiori/pic-motion/issues/new/choose)
+把照片或截图拖进 pic-motion，选择动效、清晰度和画面比例；软件会在本机完成效果预览、多图队列和 MP4 渲染，不覆盖源图，也不上传图片素材。
 
-</div>
+[下载最新版](https://github.com/yaoiori/pic-motion/releases/latest) · [使用说明](#使用) · [反馈问题](https://github.com/yaoiori/pic-motion/issues/new/choose)
 
-![图片动效效果预览界面](assets/readme/screen-preview.jpg)
+![pic-motion 首页界面：选择图片、设置输出目录、清晰度与比例，并进入效果分类](assets/readme/screen-home.png)
+
+*首页界面：选择图片并确认输出设置，随后进入效果分类预览。*
+
+## What pic-motion does
+
+把静态图片预览并渲染成动态壁纸 MP4，内置 25 款效果，它是一款轻量化、无硬件配置要求的简单便携图片壁纸制作工具，由 Python + PySide6 / Qt + Pillow 等组成，本地化程序生成。
+
+[Agent skills版本点击这里](https://github.com/yaoiori/pic-motion-agent)
 
 ## 下载
 
