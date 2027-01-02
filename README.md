@@ -82,6 +82,3 @@ python main.py
 软件只在本机处理图片和视频。软件自有源码与项目制作素材按 [MIT License](LICENSE) 发布；内置 FFmpeg/FFprobe、PySide6/Qt、NumPy、Pillow、OpenCV、抖音美好体等第三方组件遵循各自许可，详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 源码仓库不提交超过 GitHub 单文件限制的 FFmpeg/ffprobe 二进制；从源码运行前请按 [`bin/README.md`](bin/README.md) 放置，或直接使用 Release 中的完整包。
-
-作者主页：<https://github.com/yaoiori>  
-反馈邮箱：77308456@qq.com
