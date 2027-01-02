@@ -44,13 +44,14 @@ https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 
 [备用链接1](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/wisp-arc-ribbon-60.mp4)
 
-## 下载
+## 下载&安装
 
 前往 [GitHub Releases](https://github.com/yaoiori/pic-motion/releases/latest) 下载 Windows x64 版本：
 
 - **便携版**：解压 `WallpaperMotionStudio-v0.53-portable-win64.zip`，运行文件夹内的 `WallpaperMotionStudio.exe`。
+- [备用下载地址（GitHub 加速）](https://gh-proxy.com/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
 
-便携版必须保留完整文件夹，不能只复制 EXE。当前便携版主程序未做代码签名；如出现 SmartScreen 提示，可选择“更多信息 → 仍要运行”。
+便携版保留完整文件夹，不能只复制 EXE。
 
 ## 使用
 
