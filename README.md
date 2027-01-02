@@ -38,6 +38,8 @@ https://github.com/user-attachments/assets/a48f319a-4840-4c82-bcda-296ac3b823e7
 
 https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 
+> 国内网络较慢时，可使用 CDN 镜像直链，点击后由浏览器直接播放：[人物微动加强](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/head-wave-motion.mp4) · [晨光金瓣花瓣](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/mist-dawn-03.mp4) · [游丝弧带层次扫光](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/wisp-arc-ribbon-60.mp4)
+
 ## 下载
 
 前往 [GitHub Releases](https://github.com/yaoiori/pic-motion/releases/latest) 下载 Windows x64 版本：
