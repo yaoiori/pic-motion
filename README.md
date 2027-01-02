@@ -49,7 +49,8 @@ https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 前往 [GitHub Releases](https://github.com/yaoiori/pic-motion/releases/latest) 下载 Windows x64 版本：
 
 - **便携版**：解压 `WallpaperMotionStudio-v0.53-portable-win64.zip`，运行文件夹内的 `WallpaperMotionStudio.exe`。
-- [备用下载地址（GitHub 加速）](https://gh-proxy.com/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
+- [备用下载地址1（GitHub 加速）](https://gh-proxy.com/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
+- [备用下载地址2（GitHub 加速）](https://ghproxy.net/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
 
 便携版保留完整文件夹，不能只复制 EXE。
 
