@@ -30,15 +30,19 @@
 
 https://github.com/user-attachments/assets/b58fee19-2c9b-4d42-9e1a-26823f3e909f
 
+备用链接 1（JSDMirror 国内镜像，点击播放）：[人物微动加强](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/head-wave-motion.mp4)
+
 **晨光金瓣花瓣**
 
 https://github.com/user-attachments/assets/a48f319a-4840-4c82-bcda-296ac3b823e7
+
+备用链接 1（JSDMirror 国内镜像，点击播放）：[晨光金瓣花瓣](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/mist-dawn-03.mp4)
 
 **游丝弧带层次扫光**
 
 https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 
-> 国内网络较慢时，可使用 CDN 镜像直链，点击后由浏览器直接播放：[人物微动加强](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/head-wave-motion.mp4) · [晨光金瓣花瓣](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/mist-dawn-03.mp4) · [游丝弧带层次扫光](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/wisp-arc-ribbon-60.mp4)
+备用链接 1（JSDMirror 国内镜像，点击播放）：[游丝弧带层次扫光](https://cdn.jsdmirror.com/gh/yaoiori/pic-motion@main/assets/preview-proxy/wisp-arc-ribbon-60.mp4)
 
 ## 安装&下载
 
