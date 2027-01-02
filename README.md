@@ -23,8 +23,20 @@
 [Agent skills版本点击这里](https://github.com/yaoiori/pic-motion-agent)
 
 ## 效果展示
+
 当前包含 **25 款效果、7 个分类**，支持 `1080p / 720p` 和 `16:9 / 4:3` 横版输出。
 
+**人物微动加强**
+
+https://github.com/user-attachments/assets/b58fee19-2c9b-4d42-9e1a-26823f3e909f
+
+**晨光金瓣花瓣**
+
+https://github.com/user-attachments/assets/a48f319a-4840-4c82-bcda-296ac3b823e7
+
+**游丝弧带层次扫光**
+
+https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 
 ## 下载
 
