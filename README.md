@@ -51,6 +51,7 @@ https://github.com/user-attachments/assets/bf48c49d-25db-47ab-b285-280d46d0f317
 - **便携版**：解压 `WallpaperMotionStudio-v0.53-portable-win64.zip`，运行文件夹内的 `WallpaperMotionStudio.exe`。
 - [备用下载地址1（GitHub 加速）](https://gh-proxy.com/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
 - [备用下载地址2（GitHub 加速）](https://ghproxy.net/https://github.com/yaoiori/pic-motion/releases/download/v0.53/WallpaperMotionStudio-v0.53-portable-win64.zip)
+- **SHA256**：`a3a5c7a6ee4ca5ddd9a92119365b1591e44b0d4e9ae3b1355cc4aa51e05cafb3`；PowerShell 校验：`Get-FileHash .\WallpaperMotionStudio-v0.53-portable-win64.zip -Algorithm SHA256`
 
 便携版保留完整文件夹，不能只复制 EXE。
 
