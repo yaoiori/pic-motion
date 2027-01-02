@@ -4,8 +4,8 @@
 GitHub 仓库：https://github.com/yaoiori/pic-motion
 
 交付文件：
-- 安装版：WallpaperMotionStudio-Setup-0.53.exe
 - 便携版：WallpaperMotionStudio-v0.53-portable-win64.zip（必须解压整个文件夹后运行）
+- 旧安装版 WallpaperMotionStudio-Setup-0.53.exe 仅作为历史文件保留在 v0.53 Release，当前首页只提供便携版。
 
 一、基本用法
 1. 启动 WallpaperMotionStudio.exe。

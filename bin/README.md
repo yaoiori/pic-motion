@@ -7,7 +7,7 @@
 - `ffmpeg.exe`
 - `ffprobe.exe`
 
-v0.53 Release 便携版和安装包已内置对应运行文件。当前发布包使用的版本为：
+v0.53 Release 便携版已内置对应运行文件；旧安装包仅作为历史文件保留在 Release 中。当前发布包使用的版本为：
 
 - FFmpeg / ffprobe：`N-126374-g089a48eb36-20260831`
 - 构建配置启用 `--enable-gpl --enable-version3`，并包含 x264、x265 等 GPL 组件
